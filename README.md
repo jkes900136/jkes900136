@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @jkes900136
-- 👀 I’m interested in Vue.js and Rust applications
-- 🌱 I’m currently learning ASP.NET Core framework
-- 💞️ I’m looking to collaborate on writing documents for the applications of Microsoft SQL Server and Web Application Security Measures   
+- 👀 I’m interested in Rust applications
+- 🌱 I’m currently learning Axum framework
+- 💞️ I’m looking to collaborate on writing documents for the applications of Rust Security Measures   
 - 📫 How to reach me: You can open a new issue under the repository that you'd like to have a question
 
 <!---
